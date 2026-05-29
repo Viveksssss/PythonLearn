@@ -1,0 +1,7 @@
+{
+    "dependencies":["."],
+    "graphs":{
+        "personal_assistent":"./app2/personal_assistent.py:agent"
+    },
+    "env":".env"
+}

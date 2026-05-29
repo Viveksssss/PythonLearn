@@ -1,0 +1,10 @@
+**/*.csv
+**/my_models
+**/*.pkl
+**/.env
+**/.venv/
+**/.pdf
+**/*.word
+**/*.docx
+**/*.joblib
+**/*.png

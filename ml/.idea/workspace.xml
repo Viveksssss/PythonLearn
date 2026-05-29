@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="41ac0f94-72af-47ae-bfec-6a0d65b8e131" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/ml.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/pyProjectModel.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.python-version" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/data/fig/change.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/data/fig/预测效果.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/data/test.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/data/train.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409204547.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409204910.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409204912.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409205114.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409205601.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409205840.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409205929.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409211654.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409211724.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409225235.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409225713.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409225802.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409230319.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409230329.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409230558.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409230613.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409230656.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409230709.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409230751.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409231409.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409231450.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409232107.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409232213.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409232340.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409232359.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409232424.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409232926.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409233033.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409233130.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260409233143.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260410101230.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260410101757.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260410101814.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260410101922.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/predict_20260410102419.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/train_20260409203300.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/train_20260409203453.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/train_20260409203905.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/train_20260409204537.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/train_20260409225218.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/log/train_20260409231030.log" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/model/xgb.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/src/predict.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/src/train.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/utils/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/utils/common.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PowerForecasting/utils/log.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/01.1_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/01.2_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/01.3_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/01.4_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/01.5_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/01.6_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/01.7_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/02.1_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/02.2_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/02.3_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/02.4_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/02.5_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/02.6_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/02.7_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/03.1_dession_tree.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/03.2_dession_tree.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/03.3_dession_tree.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/04.1_ensemble_learning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/04.2_ensemble_learning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/04.3_ensemble_learning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/04_4.ensemble_learning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/05_1.kmeans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/05_2.kmeans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/05_3.kmeans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/05_4.kmeans.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/cost.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/abuse.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/books.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/churn.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/customers.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/demo.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/digits.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/my_titanic.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/stopwords.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/wine0501.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/wine1.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/wine2.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/红酒品质分类.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/红酒品质分类_test.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data/红酒品质分类_train.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/model1.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/model2.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/scaler.joblib" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/scaler2.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/xgboost.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/models/xgboost_best.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/tmp.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/uv.lock" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3C78Rtb8zmTs0cJYjkQUmxkSErd" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.log.executor": "Run",
+    "Python.predict.executor": "Run",
+    "Python.tmp.executor": "Run",
+    "Python.train.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/home/vivek/Codes/python/LangChain",
+    "settings.editor.selected.configurable": "preferences.pluginManager"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="train" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="ml" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/PowerForecasting/src" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/PowerForecasting/src/train.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.train" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="41ac0f94-72af-47ae-bfec-6a0d65b8e131" name="Changes" comment="" />
+      <created>1775725244646</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1775725244646</updated>
+    </task>
+    <servers />
+  </component>
+</project>

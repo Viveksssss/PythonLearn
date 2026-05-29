@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="01133bde-94aa-4317-8242-d13cd7307dd7" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/ml/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/.python-version" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/01.1_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/01.2_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/01.3_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/01.4_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/01.5_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/01.6_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/01.7_knn.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/02.1_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/02.2_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/02.3_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/02.4_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/02.5_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/02.6_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/02.7_linear_regressor.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/03.1_dession_tree.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/03.2_dession_tree.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/03.3_dession_tree.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/04.1_ensemble_learning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/04.2_ensemble_learning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/04.3_ensemble_learning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/04_4.ensemble_learning.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/cost.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/model1.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/model2.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/scaler.joblib" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/scaler2.pkl" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ml/uv.lock" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/ml" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/ml/03.2_dession_tree.py" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/ml/04.1_ensemble_learning.py" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/ml/04.2_ensemble_learning.py" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4
+}</component>
+  <component name="ProjectId" id="39QVePX1RYLMKwPiJnA6c3qTwXf" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.01.3_knn.executor": "Run",
+    "Python.01.4_knn.executor": "Run",
+    "Python.01.5_knn.executor": "Run",
+    "Python.01.6_knn.executor": "Run",
+    "Python.01.7_knn.executor": "Run",
+    "Python.01_knn.executor": "Run",
+    "Python.02.1_linear_regressor.executor": "Run",
+    "Python.02.3_linear_regressor.executor": "Run",
+    "Python.02.4_linear_regressor.pyy.executor": "Run",
+    "Python.02.5_linear_regressor.executor": "Run",
+    "Python.02.6_linear_regressor.executor": "Run",
+    "Python.02.7_linear_regressor.executor": "Run",
+    "Python.02_knn.executor": "Run",
+    "Python.03.2_dession_tree.executor": "Run",
+    "Python.03.3_dession_tree.executor": "Run",
+    "Python.04.1_ensemble_learning.executor": "Run",
+    "Python.04.2_ensemble_learning.executor": "Run",
+    "Python.04.3_ensemble_learning.executor": "Run",
+    "Python.04_4.ensemble_learning.executor": "Run",
+    "Python.cost.executor": "Run",
+    "Python.main.executor": "Run",
+    "Python.main2.executor": "Run",
+    "Python.ml.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "/home/vivek/Codes/python/ml",
+    "settings.editor.selected.configurable": "com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable",
+    "settings.editor.splitter.proportion": "0.28015563"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/data" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/ml" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Python.cost">
+    <configuration name="01.4_knn" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/ml" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ml/01.4_knn.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="01.5_knn" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/ml" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ml/01.5_knn.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="cost" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ml/cost.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="main2" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="python" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/ml/main2.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.01.5_knn" />
+        <item itemvalue="Python.01.4_knn" />
+        <item itemvalue="Python.main2" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="01133bde-94aa-4317-8242-d13cd7307dd7" name="Changes" comment="" />
+      <created>1770628375957</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770628375957</updated>
+    </task>
+    <servers />
+  </component>
+</project>

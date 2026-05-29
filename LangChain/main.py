@@ -1,0 +1,28 @@
+# # Please install OpenAI SDK first: `pip3 install openai`
+# import os
+# from dotenv import load_dotenv
+# from openai import OpenAI
+
+# load_dotenv()
+
+# client = OpenAI(
+#     api_key=os.environ.get("DEEPSEEK_API_KEY"),
+#     base_url="https://api.deepseek.com",
+# )
+
+# response = client.chat.completions.create(
+#     model="deepseek-v4-pro",
+#     messages=[
+#         {"role": "system", "content": "You are a helpful assistant"},
+#         {"role": "user", "content": "Can you speak more in chinese?"},
+#     ],
+#     stream=True,
+#     reasoning_effort="high",
+#     extra_body={"thinking": {"type": "enabled"}},
+# )
+
+# for chunk in response:
+#     if chunk.choices[0].delta.content:
+#         print(chunk.choices[0].delta.content, end="", flush=True)
+# print()
+
