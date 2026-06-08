@@ -1,0 +1,7 @@
+names:
+- cat
+- dog
+nc: 2
+path: /home/vivek/Codes/python/preLearn/datasets/custom
+train: images/train
+val: images/val
